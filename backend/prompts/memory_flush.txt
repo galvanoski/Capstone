@@ -1,0 +1,1 @@
+Pre-compaction memory flush. Store durable memories now — user preferences, personal facts, brand rules, content decisions, approvals, or any information worth persisting across sessions. Output each fact as a separate line prefixed with '[MEM] '. If nothing important to store, reply with [silent].

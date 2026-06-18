@@ -1,0 +1,8 @@
+__pycache__
+.pytest_cache
+.venv
+*.pyc
+chroma_db
+fts5_index.db
+geekcat.db
+static/images

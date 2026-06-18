@@ -1,0 +1,8 @@
+node_modules
+.output
+.git
+test-results
+*.test.ts
+e2e
+vitest.config.ts
+playwright.config.ts

@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+*.so
+
+# Environment
+.env
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Generated images
+*.png
+
+# Backend / Chroma
+backend/chroma_db/
+backend/*.db
+backend/fts5_index.db
+
+# Logs
+logs/
+
+# Uploaded / generated images
+backend/static/images/
+
+# Server logs (non-JSON)
+server.log
+server_err.log
+
+# Evaluation
+Examples/evaluation.txt
+
+# Nuxt / Frontend
+frontend/.nuxt/
+frontend/node_modules/
+frontend/dist/
+frontend/.output/
